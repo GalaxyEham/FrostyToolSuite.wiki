@@ -9,7 +9,7 @@ The current list of supported Frostbite games is as follows:
 - Star Wars: Battlefront  
 - Dragon Age: Inquisition (Exporting of data only at this time)  
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.1b](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.1b)
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2)
 
 ## Frosty Editor
 
