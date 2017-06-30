@@ -13,7 +13,8 @@ Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1
 
 Listed below are games which have some kind of initial support - Dont expect these releases to be at all stable. Once they have become more stable, they will be merged in with the main application suite:
 
-- Star Wars: Battlefront2: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2swbf2](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2swbf2)
+- Star Wars: Battlefront2     
+    [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2swbf2](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2swbf2)
 
 ## Frosty Editor
 
