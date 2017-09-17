@@ -7,11 +7,11 @@ The current list of supported Frostbite games is as follows:
 - Mass Effect: Andromeda  
 - Mirrors Edge: Catalyst  
 - Star Wars: Battlefront  
-- Dragon Age: Inquisition (Exporting of data only at this time)  
+- Dragon Age: Inquisition
+- Need for Speed
+- FIFA 17
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.2)
-
-Listed below are games which have some kind of initial support - Dont expect these releases to be at all stable. Once they have become more stable, they will be merged in with the main application suite:
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha)
 
 ## Frosty Editor
 
