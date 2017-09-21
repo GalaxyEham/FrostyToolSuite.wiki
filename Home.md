@@ -13,6 +13,8 @@ The current list of supported Frostbite games is as follows:
 
 Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha)
 
+For troubleshooting or just help in general, please visit the following discord: [https://discord.gg/sB8ZUAT](https://discord.gg/sB8ZUAT)
+
 ## Frosty Editor
 
 ![](http://i.imgur.com/Klq1Bom.jpg)
