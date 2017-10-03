@@ -2,6 +2,8 @@
 
 The frosty tool suite is a suite of tools for editing games that run on the Frostbite engine. Currently the tool suite consists of an editor for creating the mods that change the game and a mod manager for launching game with said mods.
 
+***
+
 The current list of supported Frostbite games is as follows:
 
 * Mass Effect: Andromeda
@@ -10,6 +12,8 @@ The current list of supported Frostbite games is as follows:
 * Dragon Age: Inquisition
 * Need for Speed
 * FIFA 17
+
+***
 
 The following features are available from the Editor:
 
@@ -21,6 +25,8 @@ The following features are available from the Editor:
 * Bookmarking frequently accessed assets
 * Searching/filtering by name and type of asset (hint: the following keywords are supported - type, contains, startswith, endswith. Searches can be concatenated via AND/OR eg. contains: core AND type: TextureAsset would return all TextureAsset assets with cora in the name)
 
+***
+
 The following features are available from the Mod Manager:
 
   * Multiple profiles
@@ -28,6 +34,7 @@ The following features are available from the Mod Manager:
   * Additional command line arguments can be passed thru to the executing game
   * Mod Manager can be launched via a shortcut or command line to execute a given profile and then shutdown (setup a shortcut with the following: FrostyModManager.ini -profile <ProfileName>)
 
+***
 
 For some tutorials on how to use the editor and mod manager, please go to the following website where user munchyfly goes over some howtos in video and text format: https://munchyfly.me/frostytoolsuitetutorials/
 
@@ -35,13 +42,19 @@ Before submitting an error, please go through the Error Compendium, also located
 
 For further support please go to the following discord server: https://discord.gg/sB8ZUAT and post in the "troubleshooting" channel. Make sure to take a look at the pinned items to see if your question has already been answered.
 
+***
+
 If you are experiencing issues with the game not launching from the mod manager/editor. Then please try the following before reporting the issue:
 
 1. Obtain the older v1.0.2b bcrypt.dll from here: [https://github.com/GalaxyEham/FrostyToolSuite/releases/download/v1.0.3alpha/bcrypt_1.0.2b.rar](https://github.com/GalaxyEham/FrostyToolSuite/releases/download/v1.0.3alpha/bcrypt_1.0.2b.rar)
 2. Extract the the Editor/Mod Manager install directories ThirdParty directory, replacing the one that is already in there.
 3. Delete the ModData directory and bcrypt.dll from the game directory. Then try launching again.
 
+***
+
 Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha)
+
+***
 
 ## Frosty Editor
 
