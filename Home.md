@@ -23,7 +23,7 @@ The following features are available from the Editor:
 * Full asset editing capabilities through a property grid, including new class instantation. New asset creation is not available at this time
 * Launching from the editor to be able to quickly preview your mod ingame
 * Bookmarking frequently accessed assets
-* Searching/filtering by name and type of asset (hint: the following keywords are supported - type, contains, startswith, endswith. Searches can be concatenated via AND/OR eg. contains: core AND type: TextureAsset would return all TextureAsset assets with cora in the name)
+* Searching/filtering by name and type of asset (hint: the following keywords are supported - type, contains, startswith, endswith. Searches can be concatenated via AND/OR eg. contains: cora AND type: TextureAsset would return all TextureAsset assets with cora in the name)
 
 ***
 
@@ -32,7 +32,7 @@ The following features are available from the Mod Manager:
   * Multiple profiles
   * Install mods directly from rar, zip, 7z (7z can be a little problematic, if it crashes the tool, just extract the files and install thru the normal process)
   * Additional command line arguments can be passed thru to the executing game
-  * Mod Manager can be launched via a shortcut or command line to execute a given profile and then shutdown (setup a shortcut with the following: FrostyModManager.ini -profile <ProfileName>)
+  * Mod Manager can be launched via a shortcut or command line to execute a given profile and then shutdown (setup a shortcut with the following: FrostyModManager.exe -profile <ProfileName>)
 
 ***
 
