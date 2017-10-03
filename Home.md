@@ -35,13 +35,13 @@ Before submitting an error, please go through the Error Compendium, also located
 
 For further support please go to the following discord server: https://discord.gg/sB8ZUAT and post in the "troubleshooting" channel. Make sure to take a look at the pinned items to see if your question has already been answered.
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha)
-
 If you are experiencing issues with the game not launching from the mod manager/editor. Then please try the following before reporting the issue:
 
 1. Obtain the older v1.0.2b bcrypt.dll from here: [https://github.com/GalaxyEham/FrostyToolSuite/releases/download/v1.0.3alpha/bcrypt_1.0.2b.rar](https://github.com/GalaxyEham/FrostyToolSuite/releases/download/v1.0.3alpha/bcrypt_1.0.2b.rar)
 2. Extract the the Editor/Mod Manager install directories ThirdParty directory, replacing the one that is already in there.
 3. Delete the ModData directory and bcrypt.dll from the game directory. Then try launching again.
+
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3alpha)
 
 ## Frosty Editor
 
