@@ -12,6 +12,7 @@ The current list of supported Frostbite games is as follows:
 * Dragon Age: Inquisition
 * Need for Speed
 * FIFA 17
+* FIFA 18 (Requires an encryption key to access the files for editing)
 
 ***
 
