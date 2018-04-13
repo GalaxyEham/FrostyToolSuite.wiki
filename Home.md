@@ -9,10 +9,12 @@ The current list of supported Frostbite games is as follows:
 * Mass Effect: Andromeda
 * Mirrors Edge: Catalyst
 * Star Wars: Battlefront
+* Star Wars: Battlefront II
 * Dragon Age: Inquisition
 * Need for Speed
 * FIFA 17
 * FIFA 18 (Requires an encryption key to access the files for editing)
+* Need for Speed: Payback
 
 ***
 
@@ -45,7 +47,7 @@ For further support please go to the following discord server: https://discord.g
 
 ***
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.3)
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4)
 
 ***
 
