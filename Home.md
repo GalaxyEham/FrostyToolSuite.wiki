@@ -59,5 +59,3 @@ Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1
 ## Frosty Mod Manager
 
 ![](http://i.imgur.com/ZSOg37m.jpg)
-
-![](http://i.imgur.com/-[manw4QHuEbY]-.jpg)
