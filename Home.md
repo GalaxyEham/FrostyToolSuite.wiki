@@ -60,5 +60,5 @@ Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1
 
 ![](http://i.imgur.com/ZSOg37m.jpg)
 
-![](http://i.imgur.com/-[fiaWwjZS50s]-.jpg)
+![](http://i.imgur.com/-[0CceSdR3loY]-.jpg)
 
