@@ -15,7 +15,9 @@ The current list of supported Frostbite games is as follows:
 * FIFA 17
 * FIFA 18 (Requires an encryption key to access the files for editing)
 * Need for Speed: Payback
-* Battlefield 1 (Using the optional download for v1.0.4.2+)
+* Battlefield 1
+* Madden NFL 19
+* Plants vs Zombies: Garden Warfare 2
 
 ***
 
@@ -36,7 +38,7 @@ The following features are available from the Mod Manager:
   * Multiple profiles
   * Install mods directly from rar, zip, 7z (7z can be a little problematic, if it crashes the tool, just extract the files and install thru the normal process)
   * Additional command line arguments can be passed thru to the executing game
-  * Mod Manager can be launched via a shortcut or command line to execute a given profile and then shutdown (setup a shortcut with the following: FrostyModManager.exe -profile <ProfileName>)
+  * Mod Manager can be launched via a shortcut or command line to execute a given profile and then shutdown (setup a shortcut with the following: FrostyModManager.exe -launch <ProfileName>)
 
 ***
 
