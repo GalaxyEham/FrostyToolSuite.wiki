@@ -14,6 +14,7 @@ The current list of supported Frostbite games is as follows:
 * Need for Speed
 * FIFA 17
 * FIFA 18 (Requires an encryption key to access the files for editing)
+* FIFA 19 (Read only profile. Requires an encryption key to access the files)
 * Need for Speed: Payback
 * Battlefield 1
 * Madden NFL 19
