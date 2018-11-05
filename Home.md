@@ -19,12 +19,13 @@ The current list of supported Frostbite games is as follows:
 * Battlefield 1
 * Madden NFL 19
 * Plants vs Zombies: Garden Warfare 2
+* Battlefield 4
 
 ***
 
 The following features are available from the Editor:
 
-* Texture previewing/import/export
+* Texture previewing/import/export to/from PNG/TGA/HDR or DDS
 * Mesh previewing/export to fbx, dae, obj (fbx, dae support skinning)
 * Sound previewing/export to wav
 * Full asset editing capabilities through a property grid, including new class instantation. New asset creation is not available at this time
@@ -51,7 +52,7 @@ For further support please go to the following discord server: https://discord.g
 
 ***
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4.3](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4.3)
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4.5](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.4.5)
 
 ***
 
