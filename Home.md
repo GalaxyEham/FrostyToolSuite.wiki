@@ -30,7 +30,7 @@ For support please go to the following discord server: https://discord.gg/sB8ZUA
 
 ***
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.1](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5)
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.1](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.1)
 
 ***
 
