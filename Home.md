@@ -23,6 +23,7 @@ The current list of supported Frostbite games is as follows:
 * Need for Speed: Rivals
 * Need for Speed Online (Read Only)
 * Battlefield V (Read Only)
+* Battlefield 4
 
 ***
 
