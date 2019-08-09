@@ -24,6 +24,8 @@ The current list of supported Frostbite games is as follows:
 * Need for Speed Online (Read Only)
 * Battlefield V (Read Only)
 * Battlefield 4
+* Madden NFL 20
+* Plants vs Zombies Garden Warfare (Read Only)
 
 ***
 
@@ -31,7 +33,7 @@ For support please go to the following discord server: https://discord.gg/sB8ZUA
 
 ***
 
-Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.2](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.2)
+Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.4](https://github.com/GalaxyEham/FrostyToolSuite/releases/tag/v1.0.5.4)
 
 ***
 
