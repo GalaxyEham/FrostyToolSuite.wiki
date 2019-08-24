@@ -41,10 +41,10 @@ Link to download: [https://github.com/GalaxyEham/FrostyToolSuite/releases](https
 
 ## Frosty Editor
 
-![](http://frostytoolsuitedev.gitlab.io/img/Updates/105.png)
+![](http://http://frostytoolsuite.com/img/Updates/105.png)
 
 ## Frosty Mod Manager
 
-![](http://frostytoolsuitedev.gitlab.io/img/Updates/105MM.png)
+![](http://http://frostytoolsuite.com/img/Updates/105MM.png)
 
 
